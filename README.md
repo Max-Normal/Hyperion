@@ -1,2 +1,2 @@
-# HyprArch
+# Hyperion
 My Arch Linux Setup with Hyprland Window Manager
